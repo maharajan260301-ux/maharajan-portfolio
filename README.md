@@ -5,8 +5,7 @@ My portfolio website: case studies, live websites, design principles, skills and
 ## What's in this folder
 
 - `index.html`: the whole site (styles and animations are built in)
-- `img/`: project screenshots for Mr. Philly's, Neram, Stackfront and Postline
-- `logos/`: tool logos
+- `*.webp`: project screenshots (named by project, like `neram-cover.webp`) and tool logos (`logo-*.webp`)
 - `favicon.svg`: the "M" tab icon
 - `404.html`: the page shown for a wrong link
 - `vercel.json`: Vercel settings (clean URLs, image caching)
@@ -22,4 +21,4 @@ It's a static site, so there's no build step and nothing to install.
 
 ## Update the site
 
-Replace a file in GitHub (for example a new screenshot in `img/`) and commit. Vercel redeploys automatically.
+Replace a file in GitHub (for example a new screenshot) and commit. Vercel redeploys automatically.
